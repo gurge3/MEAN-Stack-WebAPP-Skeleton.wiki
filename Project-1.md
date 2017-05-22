@@ -10,12 +10,14 @@ Describe at least 3 potential domain objects
 Ordering dishes with selected restaurants.
 Rank the dish and the restaurant.
 Track orders’ geometry location to see how long will the dishes be delivered.
+
 **Describe at least 3 potential human users for your domain**
 	Restaurant Manager, Delivery Man and Customer
 For each human user, list at least 3 goals the user could accomplish using your Website
 	Restaurant Manager: View the orders from Customers; Confirm or Cancel orders; Rank and Comment Delivery Men.
       Delivery Man: Edit the menu; Accept order from Restaurant; Update current location; Confirm Delivery.
 Customer: Search Restaurant; View Restaurant Menu; Add items into cart; Edit/clear cart; Place/Review/Edit/Cancel order; Rank and Comment Delivery Man and Restaurants..
+
 **For each human user, list at least 2 relations with other users**
 Users will get the latest delivery status information updated by the delivery man. Also users are able to rank both the delivery man and the restaurant for the service.
 Delivery man will get the information for each delivery order from restaurant manager (Address, phone or email) Also they have a rank point based on the users this man had served. They will get a higher salary if the service is outstanding. They will be fired if they got enough complaints.
@@ -29,6 +31,7 @@ Delivery man: Review comment and rank from the user.
 Delivery man: Get order delivery information and sent the order safely to the destination along with updated geometry information.
 Restaurant Manager: Review comment given by the users.
 Restaurant Manager: Publishing new dashes or changing information(address, pricing)
+
 **For each domain object, list at least 2 relations with other domain objects**
 Order the dish with selected restaurant: the dishes in the selected restaurant  can be ranked based on the popularity or user’s usual order.  
 Order the dish with selected restaurant: can check the rank of average food preparing time of the selected restaurant.
